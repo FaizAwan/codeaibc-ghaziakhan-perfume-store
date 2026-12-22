@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mehak Perfume Store — Tariq Road, Karachi (Sample Demo)</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#171019;color:#f5ead9}
+a{color:#e8c37a}header{position:sticky;top:0;z-index:20;background:rgba(23,16,25,.96);border-bottom:1px solid #4a3548;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:24px;letter-spacing:1px}.logo b{color:#e8c37a}nav{display:flex;gap:14px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:14px}
+nav a{text-decoration:none;color:#f5ead9}.cartbtn{background:#b8862e;color:#fff;border:0;padding:9px 16px;border-radius:20px;cursor:pointer;font-weight:bold}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;max-width:1150px;margin:auto;padding:38px 18px}
+.hero img{width:100%;border-radius:18px;border:1px solid #6b4d2f;object-fit:cover}
+h1{font-size:46px;margin:8px 0;color:#fff}h2{font-size:32px;color:#e8c37a;margin:0 0 8px}h3{color:#fff}
+.badge{display:inline-block;background:#3a2438;border:1px solid #b8862e;color:#e8c37a;padding:5px 12px;border-radius:14px;font-family:Arial;font-size:13px}
+.btn{background:#b8862e;color:#fff;border:0;padding:11px 20px;border-radius:22px;cursor:pointer;font-weight:bold;font-family:Arial}
+.btn2{background:transparent;color:#e8c37a;border:1px solid #b8862e;padding:10px 18px;border-radius:22px;cursor:pointer;font-family:Arial}
+section{max-width:1150px;margin:auto;padding:30px 18px}.muted{color:#cbb8a6;font-family:Arial;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:#241722;border:1px solid #4a3548;border-radius:16px;overflow:hidden}
+.card img{width:100%;height:190px;object-fit:cover;display:block}.card .pad{padding:15px}
+.cat{cursor:pointer;text-align:center;padding:24px 12px}.cat .ic{font-size:36px}
+.price{color:#e8c37a;font-size:20px;font-weight:bold}.old{text-decoration:line-through;color:#9c8a7a;font-size:14px}
+.notes{font-family:Arial;font-size:13px;color:#cbb8a6;line-height:1.5}.stars{color:#f2c14e}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}input,select,textarea{background:#241722;color:#fff;border:1px solid #6b4d5f;border-radius:10px;padding:10px;font-family:Arial}
+.toolbar input{flex:1;min-width:180px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.split img{width:100%;border-radius:16px}
+.pkg{padding:22px;text-align:center}.pkg .price{font-size:28px}
+.staff img{height:210px;object-fit:cover;object-position:top}
+figure{margin:0}figcaption{padding:12px;font-family:Arial;font-size:14px;color:#e8dcc8}
+details{background:#241722;border:1px solid #4a3548;border-radius:12px;padding:14px 16px;margin:10px 0;font-family:Arial}
+summary{cursor:pointer;color:#e8c37a;font-weight:bold}
+table{width:100%;border-collapse:collapse;font-family:Arial;font-size:14px}td,th{border-bottom:1px solid #4a3548;padding:9px;text-align:left}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid #b8862e;background:transparent;color:#e8c37a;cursor:pointer}
+.small{font-size:13px;font-family:Arial;color:#cbb8a6}.hidden{display:none}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}form input,form select,form textarea{width:100%}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#b8862e;color:#fff;padding:12px 22px;border-radius:24px;font-family:Arial;display:none;z-index:50}
+footer{background:#100a12;padding:28px 18px;text-align:center;font-family:Arial;color:#cbb8a6}
+@media(max-width:760px){.hero,.split{grid-template-columns:1fr}h1{font-size:34px}form .row{grid-template-columns:1fr}}
+</style><script src="pics1.js"></script><script src="pics2.js"></script><script src="pics3.js"></script><script src="pics4.js"></script><script src="pics5.js"></script><script src="pics6.js"></script><script>(function(){function fix(){if(!window.__P)return;document.querySelectorAll('img').forEach(function(el){var s=el.getAttribute('src')||'';var m=s.match(/__PIC(\d+)__/);if(m&&window.__P[m[1]])el.src=window.__P[m[1]];});document.querySelectorAll('[style]').forEach(function(el){var s=el.getAttribute('style')||'';var m=s.match(/__PIC(\d+)__/);if(m&&window.__P[m[1]])el.style.backgroundImage='url('+window.__P[m[1]]+')';});}document.addEventListener('DOMContentLoaded',function(){fix();new MutationObserver(fix).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});setInterval(fix,800);});})();</script></head><body>
+<header><div class="logo">🌸 <b>MEHAK</b> Perfume Store</div>
+<nav><a href="#shop">Shop</a><a href="#gift">Gift Wrapping</a><a href="#packages">Packages</a><a href="#team">Our Team</a><a href="#gallery">Gallery</a><a href="#faq">FAQs</a><a href="#orders">My Orders</a><a href="#admin">Admin</a></nav>
+<button class="cartbtn" id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button></header>
+
+<div class="hero"><div>
+<span class="badge">Sample Demo • Tariq Road, Karachi</span>
+<h1>Khushboo jo yaad reh jaye.</h1>
+<p class="muted">Mehak Perfume Store — imported perfumes, pure attar, premium oud and ready gift sets, right on Tariq Road, Karachi. Try before you buy at our fragrance counter, or order online for home delivery across Karachi.</p>
+<p class="muted">🎁 Use promo code <b style="color:#e8c37a">MEHAK10</b> for 10% off • Free delivery on orders over Rs 5,000 (sample)</p>
+<button class="btn" id="shopNow">Shop Perfumes</button> <button class="btn2" id="giftBtn">Gift Wrapping</button>
+</div><img id="heroImg" alt="Luxury perfume bottle at Mehak Perfume Store"></div>
+
+<section><h2>Shop by Category</h2><p class="muted">Tap a category to filter the shop below.</p>
+<div class="grid" id="cats"></div></section>
+
+<section id="shop"><h2>Our Collection</h2>
+<p class="muted">All products, prices and ratings below are <b>sample demo data</b> in PKR.</p>
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search perfume, attar, oud, notes...">
+<select id="catFilter"><option value="all">All Categories</option><option value="men">Men</option><option value="women">Women</option><option value="attar">Attar</option><option value="oud">Oud</option><option value="gift">Gift Sets</option></select>
+<select id="sort"><option value="featured">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Top Rated</option><option value="name">Name A–Z</option></select>
+</div><div class="grid" id="products"></div><p class="muted" id="noResults"></p></section>
+
+<section id="gift"><div class="split"><img id="giftImg" alt="Perfume bottle ready for gift wrapping">
+<div><h2>🎀 Gift Wrapping Service</h2>
+<p class="muted">Shaadi, birthday ya Eid — make it special. We wrap your perfume in a premium gift box with ribbon, a hand-written message card and a Mehak gift bag.</p>
+<ul class="muted"><li>Standard wrap — Rs 299 (sample)</li><li>Premium box + card + bag — Rs 499 (sample)</li><li>Free premium wrap on gift sets over Rs 8,000 (sample)</li><li>Message card in English or Roman Urdu</li></ul>
+<button class="btn" id="addWrap">Add Premium Wrap (Rs 499) to Order</button>
+</div></div></section>
+
+<section id="packages"><h2>Fragrance Packages &amp; Bundles</h2><p class="muted">Sample bundles — save more together.</p>
+<div class="grid" id="pkgs"></div></section>
+
+<section id="team"><h2>Meet Our Team</h2><p class="muted">Sample staff details — phone numbers are sample 03xx numbers.</p>
+<div class="grid" id="staff"></div></section>
+
+<section id="gallery"><h2>Gallery</h2><div class="grid" id="galleryGrid"></div></section>
+
+<section id="cartSec"><h2>🛒 Your Cart &amp; Checkout</h2>
+<div id="cartBox"></div>
+<div class="toolbar"><input id="promo" placeholder="Promo code (try MEHAK10)"><button class="btn2" id="applyPromo">Apply Promo</button>
+<label class="muted"><input type="checkbox" id="wrapCheck"> Premium gift wrap +Rs 499</label></div>
+<div id="totals" class="muted"></div>
+<h3>Checkout (Sample)</h3>
+<form id="checkoutForm">
+<div class="row"><input id="coName" placeholder="Full name *" required><input id="coPhone" placeholder="Mobile 03xx-xxxxxxx *" required></div>
+<div class="row"><input id="coAddress" placeholder="Delivery address *" required>
+<select id="coCity"><option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Other (sample)</option></select></div>
+<div class="row"><select id="coPay"><option>Cash on Delivery</option><option>Bank Transfer (sample)</option><option>Card on Delivery (sample)</option></select>
+<input id="coNote" placeholder="Order note / gift message (optional)"></div>
+<button class="btn" type="submit">Place Order</button>
+</form><p id="orderMsg" class="muted"></p></section>
+
+<section id="orders"><h2>📦 My Orders</h2><div id="myOrders"></div></section>
+
+<section id="faq"><h2>FAQs</h2><div id="faqs"></div></section>
+
+<section><h2>Store Hours &amp; Contact</h2>
+<p class="muted">📍 Mehak Perfume Store, Tariq Road, Karachi (sample address)<br>
+📞 0300-1234567 (sample) • ✉️ hello@mehakperfume.example (sample)<br>
+🕙 Monday–Saturday: 11:00 AM – 10:00 PM<br>🕙 Sunday: 2:00 PM – 10:00 PM<br>
+🚚 Karachi delivery in 1–2 working days (sample); delivery Rs 250, free over Rs 5,000.</p></section>
+
+<section id="admin"><h2>Admin Panel (Demo)</h2>
+<div id="adminLogin"><p class="muted">Demo login — username <b>admin</b>, password <b>admin123</b></p>
+<div class="toolbar"><input id="adUser" placeholder="Username"><input id="adPass" type="password" placeholder="Password">
+<button class="btn" id="adLoginBtn">Login</button></div><p class="muted" id="adMsg"></p></div>
+<div id="adminPanel" class="hidden">
+<h3>Orders</h3><div id="adminOrders"></div>
+<h3>Add Product</h3>
+<form id="addProductForm"><div class="row"><input id="npName" placeholder="Product name *" required>
+<select id="npCat"><option value="men">Men</option><option value="women">Women</option><option value="attar">Attar</option><option value="oud">Oud</option><option value="gift">Gift Sets</option></select></div>
+<div class="row"><input id="npPrice" type="number" min="1" placeholder="New price PKR *" required>
+<input id="npOld" type="number" min="0" placeholder="Old price PKR"></div>
+<div class="row"><input id="npSize" placeholder="Size e.g. 100ml"><input id="npNotes" placeholder="Notes e.g. Top: Bergamot • Heart: Rose • Base: Musk"></div>
+<button class="btn" type="submit">Add Product</button></form>
+<h3>Manage Products</h3><div id="adminProducts"></div>
+<p><button class="btn2" id="resetDemo">Reset Demo Data</button> <button class="btn2" id="adLogout">Logout</button></p>
+</div></section>
+
+<footer>Mehak Perfume Store, Tariq Road, Karachi — <b>Sample demo website.</b> All products, prices, staff and orders are sample data stored only in your browser (localStorage). Real online saving, payments and order management need a backend/database.<br>© 2026 Mehak Perfume Store (demo)</footer>
+<div id="toast"></div>
+
+<script>
+var IMGS={"hero": "__PIC0__", "giftWrap": "__PIC1__", "p0": "__PIC2__", "p1": "__PIC3__", "p2": "__PIC4__", "p3": "__PIC5__", "p4": "__PIC6__", "p5": "__PIC7__", "p6": "__PIC8__", "p7": "__PIC9__", "p8": "__PIC10__", "p9": "__PIC11__", "p10": "__PIC12__", "p11": "__PIC13__", "p12": "__PIC14__", "p13": "__PIC15__", "p14": "__PIC16__", "g0": "__PIC17__", "g1": "__PIC18__", "g2": "__PIC19__", "g3": "__PIC20__", "imran": "__PIC21__", "hira": "__PIC22__", "kashif": "__PIC23__", "mehwish": "__PIC24__", "arsalan": "__PIC25__"};
+var DEFAULT_PRODUCTS=[
+{id:'p0',name:'Midnight Blue Pour Homme',cat:'men',size:'100ml',price:6499,old:7999,rating:4.8,img:'p0',notes:'Top: Bergamot, Grapefruit • Heart: Lavender, Sage • Base: Cedarwood, Musk'},
+{id:'p1',name:'Noir Intense Eau de Parfum',cat:'men',size:'100ml',price:8999,old:10999,rating:4.9,img:'p1',notes:'Top: Black Pepper • Heart: Leather, Iris • Base: Amber, Vetiver'},
+{id:'p2',name:'Royal Oud Noir for Men',cat:'men',size:'75ml',price:11499,old:13999,rating:4.7,img:'p2',notes:'Top: Cardamom • Heart: Oud, Rose • Base: Sandalwood, Amber'},
+{id:'p3',name:'Gulbahar Floral Bloom',cat:'women',size:'100ml',price:5999,old:7499,rating:4.8,img:'p3',notes:'Top: Peony, Litchi • Heart: Rose, Jasmine • Base: White Musk'},
+{id:'p4',name:'Rose Quartz Eau de Parfum',cat:'women',size:'50ml',price:5499,old:6499,rating:4.9,img:'p4',notes:'Top: Pink Pepper • Heart: Damask Rose • Base: Vanilla, Musk'},
+{id:'p5',name:'Peony Whisper Mini',cat:'women',size:'30ml',price:2999,old:3799,rating:4.6,img:'p5',notes:'Top: Pear • Heart: Peony • Base: Soft Musk'},
+{id:'p6',name:'Attar-e-Mehak Gold',cat:'attar',size:'12ml',price:3499,old:4499,rating:5.0,img:'p6',notes:'Top: Saffron • Heart: Rose, Amber • Base: Musk, Sandalwood'},
+{id:'p7',name:'Pure Musk Attar',cat:'attar',size:'6ml',price:1499,old:1999,rating:4.7,img:'p7',notes:'Top: White Flowers • Heart: Musk • Base: Amber'},
+{id:'p8',name:'Attar Sample Vial Set (6)',cat:'attar',size:'6 x 3ml',price:1999,old:2599,rating:4.5,img:'p8',notes:'Top: Citrus • Heart: Rose, Oud • Base: Musk — try 6 attars'},
+{id:'p9',name:'Dehn Al Oud Premium',cat:'oud',size:'50ml',price:14999,old:18999,rating:4.9,img:'p9',notes:'Top: Saffron • Heart: Cambodian Oud • Base: Amber, Leather'},
+{id:'p10',name:'Oud Chips — Bakhoor Wood',cat:'oud',size:'50g',price:3999,old:4999,rating:4.8,img:'p10',notes:'Top: Smoky Wood • Heart: Oud Resin • Base: Amber Incense'},
+{id:'p11',name:'Bakhoor Mehak Incense',cat:'oud',size:'80g',price:2499,old:3199,rating:4.6,img:'p11',notes:'Top: Rose • Heart: Bakhoor Wood • Base: Musk, Amber'},
+{id:'p12',name:'Luxury Trio Gift Set',cat:'gift',size:'3 x 30ml',price:7999,old:9999,rating:4.9,img:'p12',notes:'Top: Citrus • Heart: Floral, Woody • Base: Musk — 3 scents, gift box'},
+{id:'p13',name:'Attar Discovery Gift Box',cat:'gift',size:'4 x 6ml',price:4999,old:6299,rating:4.8,img:'p13',notes:'Top: Saffron • Heart: Rose, Musk • Base: Oud — premium black box'},
+{id:'p14',name:'Mehak Signature Gift Set',cat:'gift',size:'100ml + 12ml attar',price:9999,old:12499,rating:5.0,img:'p14',notes:'Top: Bergamot • Heart: Rose, Oud • Base: Amber, Musk'}
+];
+var PACKAGES=[
+{id:'pkg1',name:'Eid Gift Bundle',price:8999,old:11999,desc:'1 perfume (100ml) + 1 attar (12ml) + premium gift wrap + message card'},
+{id:'pkg2',name:'Couple Bundle',price:10999,old:14498,desc:'His Midnight Blue 100ml + Her Rose Quartz 50ml + gift bag'},
+{id:'pkg3',name:'Oud Lovers Bundle',price:16999,old:21498,desc:'Dehn Al Oud 50ml + Oud Chips 50g + Bakhoor 80g'}];
+var STAFF=[
+{name:'Imran Sattar',role:'Owner',phone:'0300-1234501 (sample)',time:'Mon–Sat, 11 AM – 8 PM',img:'imran'},
+{name:'Hira Aslam',role:'Sales Consultant',phone:'0300-1234502 (sample)',time:'Mon–Sat, 12 PM – 9 PM',img:'hira'},
+{name:'Kashif Raza',role:'Fragrance Expert',phone:'0300-1234503 (sample)',time:'Tue–Sun, 11 AM – 10 PM',img:'kashif'},
+{name:'Mehwish Tariq',role:'Online Orders',phone:'0300-1234504 (sample)',time:'Mon–Sat, 10 AM – 6 PM',img:'mehwish'},
+{name:'Arsalan Bhatti',role:'Delivery Rider',phone:'0300-1234505 (sample)',time:'Mon–Sun, 12 PM – 10 PM',img:'arsalan'}];
+var CATS=[['men','🧔','Men','Bold, fresh & woody scents'],['women','🌸','Women','Floral, sweet & elegant'],['attar','🕌','Attar','Pure alcohol-free attar oils'],['oud','🪵','Oud & Bakhoor','Premium oud and incense'],['gift','🎁','Gift Sets','Ready-to-gift boxes']];
+var GALLERY=[['g0','Attar chest — traditional attar bottles in a wooden box'],['g1','Pure attar oils at our testing counter'],['g2','Oud & bakhoor ritual — chips, burner and attar'],['g3','Bakhoor smoke — ghar ko mehakta hua']];
+var FAQS=[['Are your perfumes original?','Sample answer: Yes, we stock original imported perfumes and pure attars, with tester available in store before you buy.'],
+['Do you deliver in Karachi?','Sample answer: Yes — 1–2 working days, Rs 250 delivery, free on orders over Rs 5,000. Cash on Delivery available.'],
+['Can I exchange a perfume?','Sample answer: Unopened, sealed items can be exchanged within 7 days with receipt (sample policy).'],
+['How long does attar last?','Sample answer: Pure attar usually lasts 8–12 hours on skin and longer on clothes (sample).'],
+['Do you offer gift wrapping?','Sample answer: Yes — standard Rs 299, premium box with card and bag Rs 499.']];
+function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function save(k,v){localStorage.setItem(k,JSON.stringify(v))}
+var products=load('mehak_products',null)||DEFAULT_PRODUCTS.slice();
+var cart=load('mehak_cart',[]); var orders=load('mehak_orders',[]); var promoApplied=false;
+function rs(n){return 'Rs '+Number(n).toLocaleString('en-PK')}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2400)}
+function stars(r){var s='';for(var i=1;i<=5;i++)s+=i<=Math.round(r)?'★':'☆';return s}
+document.getElementById('heroImg').src=IMGS.hero;
+document.getElementById('giftImg').src=IMGS.giftWrap;
+document.getElementById('cats').innerHTML=CATS.map(function(c){return '<div class="card cat" data-catcard="'+c[0]+'"><div class="ic">'+c[1]+'</div><h3>'+c[2]+'</h3><p class="muted">'+c[3]+'</p></div>'}).join('');
+document.getElementById('pkgs').innerHTML=PACKAGES.map(function(p){return '<div class="card pkg"><h3>'+esc(p.name)+'</h3><p class="muted">'+esc(p.desc)+'</p><p><span class="old">'+rs(p.old)+'</span> <span class="price">'+rs(p.price)+'</span></p><button class="btn" data-addpkg="'+p.id+'">Add Bundle to Cart</button></div>'}).join('');
+document.getElementById('staff').innerHTML=STAFF.map(function(s){return '<div class="card staff"><img src="'+IMGS[s.img]+'" alt="'+esc(s.name)+'"><div class="pad"><h3>'+esc(s.name)+'</h3><p class="muted"><b style="color:#e8c37a">'+esc(s.role)+'</b><br>📞 '+esc(s.phone)+'<br>🕙 '+esc(s.time)+'</p></div></div>'}).join('');
+document.getElementById('galleryGrid').innerHTML=GALLERY.map(function(g){return '<figure class="card"><img src="'+IMGS[g[0]]+'" alt="'+esc(g[1])+'" style="width:100%;height:190px;object-fit:cover"><figcaption>'+esc(g[1])+'</figcaption></figure>'}).join('');
+document.getElementById('faqs').innerHTML=FAQS.map(function(f){return '<details><summary>'+esc(f[0])+'</summary><p class="muted">'+esc(f[1])+'</p></details>'}).join('');
+function renderProducts(){
+ var q=document.getElementById('search').value.toLowerCase(),cat=document.getElementById('catFilter').value,sort=document.getElementById('sort').value;
+ var list=products.filter(function(p){return (cat==='all'||p.cat===cat)&&(p.name+' '+p.notes+' '+p.cat).toLowerCase().indexOf(q)>-1});
+ if(sort==='low')list.sort(function(a,b){return a.price-b.price}); if(sort==='high')list.sort(function(a,b){return b.price-a.price});
+ if(sort==='rating')list.sort(function(a,b){return b.rating-a.rating}); if(sort==='name')list.sort(function(a,b){return a.name.localeCompare(b.name)});
+ document.getElementById('products').innerHTML=list.map(function(p){
+  var img=p.img&&IMGS[p.img]?'<img src="'+IMGS[p.img]+'" alt="'+esc(p.name)+'">':'<div style="height:190px;display:flex;align-items:center;justify-content:center;font-size:60px">🌸</div>';
+  return '<div class="card">'+img+'<div class="pad"><span class="badge">'+esc(p.cat.toUpperCase())+' • '+esc(p.size)+'</span><h3>'+esc(p.name)+'</h3><p class="stars">'+stars(p.rating)+' '+p.rating+'</p><p class="notes">'+esc(p.notes)+'</p><p><span class="old">'+rs(p.old)+'</span> <span class="price">'+rs(p.price)+'</span></p><button class="btn" data-add="'+p.id+'">Add to Cart</button></div></div>'}).join('');
+ document.getElementById('noResults').textContent=list.length?'':'No perfumes match your search. Try another name or category.';
+}
+function cartTotals(){
+ var sub=cart.reduce(function(s,i){return s+i.price*i.qty},0);
+ var wrap=document.getElementById('wrapCheck').checked&&cart.length?499:0;
+ var disc=promoApplied?Math.round(sub*0.10):0;
+ var del=cart.length?(sub-disc>=5000?0:250):0;
+ return{sub:sub,wrap:wrap,disc:disc,del:del,total:sub-disc+wrap+del};
+}
+function renderCart(){
+ document.getElementById('cartCount').textContent=cart.reduce(function(s,i){return s+i.qty},0);
+ var box=document.getElementById('cartBox');
+ if(!cart.length){box.innerHTML='<p class="muted">Your cart is empty — add a perfume from the collection above.</p>'}
+ else box.innerHTML='<table><tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th></th></tr>'+cart.map(function(i,idx){
+  return '<tr><td>'+esc(i.name)+'</td><td>'+rs(i.price)+'</td><td class="qty"><button data-dec="'+idx+'">−</button> '+i.qty+' <button data-inc="'+idx+'">+</button></td><td>'+rs(i.price*i.qty)+'</td><td><button class="btn2" data-remove="'+idx+'">Remove</button></td></tr>'}).join('')+'</table>';
+ var t=cartTotals();
+ document.getElementById('totals').innerHTML=cart.length?('Subtotal: '+rs(t.sub)+(t.disc?'<br>Promo MEHAK10 (10% off): −'+rs(t.disc):'')+(t.wrap?'<br>Premium gift wrap: '+rs(t.wrap):'')+'<br>Delivery: '+(t.del?rs(t.del):'FREE')+'<br><b style="color:#e8c37a;font-size:19px">Total: '+rs(t.total)+'</b>'):'';
+ save('mehak_cart',cart);
+}
+function addToCart(item){var f=cart.filter(function(i){return i.id===item.id})[0];if(f)f.qty++;else cart.push({id:item.id,name:item.name,price:item.price,qty:1});renderCart();toast(item.name+' added to cart ✓')}
+function renderOrders(){
+ document.getElementById('myOrders').innerHTML=orders.length?orders.slice().reverse().map(function(o){
+  return '<div class="card" style="padding:16px;margin-bottom:12px"><b style="color:#e8c37a">'+esc(o.ref)+'</b> <span class="badge">'+esc(o.status)+'</span><p class="muted">'+esc(o.date)+' • '+esc(o.name)+' • '+esc(o.city)+' • '+esc(o.pay)+'<br>'+o.items.map(function(i){return esc(i.name)+' x'+i.qty}).join(', ')+'<br><b>Total: '+rs(o.total)+'</b></p></div>'}).join('')
+ :'<p class="muted">No orders yet. Your placed orders will appear here (saved in this browser).</p>';
+}
+function renderAdmin(){
+ document.getElementById('adminOrders').innerHTML=orders.length?'<table><tr><th>Ref</th><th>Customer</th><th>Total</th><th>Status</th></tr>'+orders.map(function(o,idx){
+  var opts=['Pending','Confirmed','Out for Delivery','Delivered','Cancelled'].map(function(s){return '<option'+(s===o.status?' selected':'')+'>'+s+'</option>'}).join('');
+  return '<tr><td>'+esc(o.ref)+'<br><span class="small">'+esc(o.date)+'</span></td><td>'+esc(o.name)+'<br><span class="small">'+esc(o.phone)+' • '+esc(o.city)+'</span></td><td>'+rs(o.total)+'</td><td><select data-status="'+idx+'">'+opts+'</select></td></tr>'}).join('')+'</table>'
+ :'<p class="muted">No orders yet.</p>';
+ document.getElementById('adminProducts').innerHTML='<table><tr><th>Product</th><th>Category</th><th>Price</th><th></th></tr>'+products.map(function(p){
+  return '<tr><td>'+esc(p.name)+'</td><td>'+esc(p.cat)+'</td><td>'+rs(p.price)+'</td><td><button class="btn2" data-delprod="'+p.id+'">Delete</button></td></tr>'}).join('')+'</table>';
+}
+document.addEventListener('click',function(e){
+ var t=e.target;
+ var add=t.getAttribute('data-add'),pkg=t.getAttribute('data-addpkg'),inc=t.getAttribute('data-inc'),dec=t.getAttribute('data-dec'),rem=t.getAttribute('data-remove'),del=t.getAttribute('data-delprod');
+ var card=t.closest?t.closest('[data-catcard]'):null;
+ if(add){var p=products.filter(function(x){return x.id===add})[0];if(p)addToCart(p)}
+ if(pkg){var b=PACKAGES.filter(function(x){return x.id===pkg})[0];if(b)addToCart(b)}
+ if(inc!==null&&inc!==undefined&&t.hasAttribute('data-inc')){cart[+inc].qty++;renderCart()}
+ if(t.hasAttribute('data-dec')){var i=+dec;cart[i].qty--;if(cart[i].qty<1)cart.splice(i,1);renderCart()}
+ if(t.hasAttribute('data-remove')){cart.splice(+rem,1);renderCart()}
+ if(del){products=products.filter(function(x){return x.id!==del});save('mehak_products',products);renderProducts();renderAdmin();toast('Product deleted')}
+ if(card){document.getElementById('catFilter').value=card.getAttribute('data-catcard');renderProducts();document.getElementById('shop').scrollIntoView({behavior:'smooth'})}
+});
+document.addEventListener('change',function(e){
+ if(e.target.hasAttribute&&e.target.hasAttribute('data-status')){orders[+e.target.getAttribute('data-status')].status=e.target.value;save('mehak_orders',orders);renderOrders();toast('Order status updated')}
+ if(e.target.id==='wrapCheck')renderCart();
+});
+['search','catFilter','sort'].forEach(function(id){document.getElementById(id).addEventListener('input',renderProducts);document.getElementById(id).addEventListener('change',renderProducts)});
+document.getElementById('cartBtn').addEventListener('click',function(){document.getElementById('cartSec').scrollIntoView({behavior:'smooth'})});
+document.getElementById('shopNow').addEventListener('click',function(){document.getElementById('shop').scrollIntoView({behavior:'smooth'})});
+document.getElementById('giftBtn').addEventListener('click',function(){document.getElementById('gift').scrollIntoView({behavior:'smooth'})});
+document.getElementById('addWrap').addEventListener('click',function(){document.getElementById('wrapCheck').checked=true;renderCart();document.getElementById('cartSec').scrollIntoView({behavior:'smooth'});toast('Premium gift wrap added ✓')});
+document.getElementById('applyPromo').addEventListener('click',function(){
+ var code=document.getElementById('promo').value.trim().toUpperCase();
+ promoApplied=(code==='MEHAK10');renderCart();
+ toast(promoApplied?'MEHAK10 applied — 10% off ✓':'Invalid promo code (try MEHAK10)');});
+document.getElementById('checkoutForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ if(!cart.length){toast('Cart is empty — add a perfume first');return}
+ var name=document.getElementById('coName').value.trim(),phone=document.getElementById('coPhone').value.trim(),addr=document.getElementById('coAddress').value.trim();
+ if(!name||!phone||!addr){toast('Please fill name, phone and address');return}
+ var t=cartTotals();
+ var ref='MEHAK-'+Math.floor(100000+Math.random()*900000);
+ var order={ref:ref,date:new Date().toLocaleString('en-PK'),name:name,phone:phone,address:addr,city:document.getElementById('coCity').value,pay:document.getElementById('coPay').value,note:document.getElementById('coNote').value.trim(),items:cart.slice(),wrap:t.wrap,discount:t.disc,delivery:t.del,total:t.total,status:'Pending'};
+ orders.push(order);save('mehak_orders',orders);
+ cart=[];promoApplied=false;document.getElementById('promo').value='';document.getElementById('wrapCheck').checked=false;
+ renderCart();renderOrders();renderAdmin();e.target.reset();
+ document.getElementById('orderMsg').innerHTML='✅ <b>Order placed (sample)!</b> Your order reference is <b style="color:#e8c37a">'+ref+'</b> — Total '+rs(order.total)+' ('+esc(order.pay)+'). We will call '+esc(phone)+' to confirm. Track it under My Orders below.';
+ toast('Order '+ref+' placed ✓');
+ document.getElementById('orders').scrollIntoView({behavior:'smooth'});
+});
+document.getElementById('adLoginBtn').addEventListener('click',function(){
+ if(document.getElementById('adUser').value.trim()==='admin'&&document.getElementById('adPass').value==='admin123'){
+  document.getElementById('adminLogin').classList.add('hidden');document.getElementById('adminPanel').classList.remove('hidden');renderAdmin();toast('Welcome, Admin ✓');
+ }else document.getElementById('adMsg').textContent='Wrong username or password. Demo: admin / admin123';
+});
+document.getElementById('adLogout').addEventListener('click',function(){document.getElementById('adminPanel').classList.add('hidden');document.getElementById('adminLogin').classList.remove('hidden')});
+document.getElementById('addProductForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ var price=+document.getElementById('npPrice').value;if(!price)return;
+ products.unshift({id:'custom'+Date.now(),name:document.getElementById('npName').value.trim(),cat:document.getElementById('npCat').value,size:document.getElementById('npSize').value.trim()||'100ml',price:price,old:+document.getElementById('npOld').value||price,rating:4.5,img:'',notes:document.getElementById('npNotes').value.trim()||'Top: Citrus • Heart: Floral • Base: Musk'});
+ save('mehak_products',products);renderProducts();renderAdmin();e.target.reset();toast('Product added ✓');
+});
+document.getElementById('resetDemo').addEventListener('click',function(){
+ localStorage.removeItem('mehak_products');localStorage.removeItem('mehak_cart');localStorage.removeItem('mehak_orders');
+ products=DEFAULT_PRODUCTS.slice();cart=[];orders=[];promoApplied=false;
+ renderProducts();renderCart();renderOrders();renderAdmin();toast('Demo data reset ✓');
+});
+renderProducts();renderCart();renderOrders();
+</script></body></html>
